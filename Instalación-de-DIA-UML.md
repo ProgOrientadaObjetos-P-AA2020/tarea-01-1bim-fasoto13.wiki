@@ -5,7 +5,7 @@ Las principales funciones de este software son:
 1. Nos permite presentar al cliente el sistema de como nuestro código va a trabajar, haciéndolo entendible para el lenguaje común.
 2. Le permite visualizar de forma gráfica al cliente el sistema de trabajo de nuestro código.
 3. Nos permite construir un diagrama de como funciona el algoritmo que queremos trabajar.
-4. Facilita la documentación de nuestro proceso para hacer más fácil su revisión.
+4. Facilita la documentación de nuestro proceso para hacer más fácil su revisión posteriormente.
 
 ## Proceso de Instalacion de DIA-UML.
 
